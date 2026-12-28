@@ -1,1 +1,84 @@
-h
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-28T10:00:00Z",
+  "defaults": {
+    "serverPort": 443,
+    "wsPath": "/ssh-ws",
+    "useTls": true,
+    "verifyTlsCert": true,
+    "username": "YOUR_SSH_USERNAME",
+    "password": "YOUR_SSH_PASSWORD",
+    "pinnedHostKeySha256": "",
+    "localSocksPort": 10808,
+    "udpgwPort": 7300,
+    "dnsServer": "1.1.1.1",
+    "mtu": 1400,
+    "keepAliveSec": 25
+  },
+  "networks": [
+    {
+      "id": "mtn",
+      "name": "MTN",
+      "shortLabel": "MTN",
+      "enabled": true,
+      "mtu": 1420,
+      "dnsServer": "8.8.8.8",
+      "keepAliveSec": 25,
+      "description": "MTN mobile data profile"
+    },
+    {
+      "id": "glo",
+      "name": "Glo",
+      "shortLabel": "glo",
+      "enabled": true,
+      "mtu": 1400,
+      "dnsServer": "1.1.1.1",
+      "keepAliveSec": 25,
+      "description": "Glo mobile data profile"
+    },
+    {
+      "id": "airtel",
+      "name": "Airtel",
+      "shortLabel": "airtel",
+      "enabled": true,
+      "mtu": 1400,
+      "dnsServer": "1.1.1.1",
+      "keepAliveSec": 25,
+      "description": "Airtel mobile data profile"
+    },
+    {
+      "id": "telecel",
+      "name": "Telecel",
+      "shortLabel": "telecel",
+      "enabled": true,
+      "mtu": 1400,
+      "dnsServer": "1.1.1.1",
+      "keepAliveSec": 25,
+      "description": "Telecel mobile data profile"
+    }
+  ],
+  "servers": [
+    {
+      "id": "us-1",
+      "enabled": true,
+      "country": "United States",
+      "countryCode": "US",
+      "city": "New York",
+      "label": "US Server 1",
+      "serverHost": "us.yourdomain.com",
+      "hostHeader": "us.yourdomain.com",
+      "sniServerName": "us.yourdomain.com"
+    },
+    {
+      "id": "uk-1",
+      "enabled": true,
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "city": "London",
+      "label": "UK Server 1",
+      "serverHost": "uk.yourdomain.com",
+      "hostHeader": "uk.yourdomain.com",
+      "sniServerName": "uk.yourdomain.com"
+    }
+  ]
+}
