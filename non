@@ -1,13 +1,14 @@
+
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T10:00:00Z",
+  "updatedAt": "2026-12-29T06:00:00Z",
   "defaults": {
     "serverPort": 443,
-    "wsPath": "/ssh-ws",
+    "wsPath": "",
     "useTls": true,
     "verifyTlsCert": true,
-    "username": "YOUR_SSH_USERNAME",
-    "password": "YOUR_SSH_PASSWORD",
+    "username": "u4295837830",
+    "password": "u4295837830",
     "pinnedHostKeySha256": "",
     "localSocksPort": 10808,
     "udpgwPort": 7300,
@@ -63,22 +64,11 @@
       "enabled": true,
       "country": "United States",
       "countryCode": "US",
-      "city": "New York",
+      "city": "United States",
       "label": "US Server 1",
-      "serverHost": "us.yourdomain.com",
-      "hostHeader": "us.yourdomain.com",
-      "sniServerName": "us.yourdomain.com"
-    },
-    {
-      "id": "uk-1",
-      "enabled": true,
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "city": "London",
-      "label": "UK Server 1",
-      "serverHost": "uk.yourdomain.com",
-      "hostHeader": "uk.yourdomain.com",
-      "sniServerName": "uk.yourdomain.com"
+      "serverHost": "3h-unitedstates3.09vpn.com",
+      "hostHeader": "3h-unitedstates3.09vpn.com",
+      "sniServerName": "3h-unitedstates3.09vpn.com"
     }
   ]
 }
