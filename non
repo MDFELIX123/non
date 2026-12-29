@@ -32,7 +32,7 @@
       "name": "MTN",
       "shortLabel": "MTN",
       "enabled": true,
-      "mode": "FDNS",
+      "mode": "DNS",
       "mtu": 1420,
       "dnsServer": "8.8.8.8",
       "keepAliveSec": 25,
@@ -71,7 +71,12 @@
       "label": "US Server 1",
       "serverHost": "38.107.232.36",
       "hostHeader": "3h-unitedstates1.09vpn.com",
-      "sniServerName": "3h-unitedstates1.09vpn.com"
+      "sniServerName": "3h-unitedstates1.09vpn.com",
+      "serverPort": 443,
+      "transport": "wss",
+      "wsPath": "/",
+      "useTls": true,
+      "verifyTlsCert": true
     }
   ]
 }
