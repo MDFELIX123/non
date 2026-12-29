@@ -3,7 +3,8 @@
   "updatedAt": "2026-12-30T00:00:00Z",
   "defaults": {
     "serverPort": 443,
-    "wsPath": "/ssh-ws",
+    "wsPath": "/",
+    "transport": "wss",
     "useTls": true,
     "verifyTlsCert": true,
     "username": "u2137082954",
@@ -69,7 +70,7 @@
       "countryCode": "US",
       "city": "New York",
       "label": "US Server 1",
-      "serverHost": "38.107.232.36",
+      "serverHost": "3h-unitedstates1.09vpn.com",
       "hostHeader": "3h-unitedstates1.09vpn.com",
       "sniServerName": "3h-unitedstates1.09vpn.com",
       "serverPort": 443,
