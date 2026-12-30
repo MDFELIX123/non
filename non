@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-30T00:00:00Z",
   "defaults": {
     "serverPort": 443,
-    "wsPath": "/ssh-ws",
+    "wsPath": "/",
     "useTls": true,
     "verifyTlsCert": true,
-    "username": "u2137082954",
-    "password": "u2137082954",
+    "username": "d7yz2b98",
+    "password": "scK8bydJQIsTjI56",
     "pinnedHostKeySha256": "",
     "localSocksPort": 10808,
     "udpgwPort": 7300,
@@ -66,21 +66,17 @@
   ],
   "servers": [
     {
-      "id": "us-1",
-      "country": "United States",
-      "countryCode": "US",
-      "city": "New York",
-      "label": "US - New York - 01",
+      "id": "gh-acc-01",
+      "country": "Ghana",
+      "countryCode": "GH",
+      "city": "Accra",
+      "label": "GH - Accra - 01",
       "enabled": true,
-      "serverHost": "3h-unitedstates1.09vpn.com",
-      "hostHeader": "3h-unitedstates1.09vpn.com",
-      "sniServerName": "3h-unitedstates1.09vpn.com",
-      "serverPort": 443,
-      "wsPath": "/ssh-ws",
+      "serverHost": "YOUR_VPS_HOST_OR_DOMAIN",
+      "hostHeader": "YOUR_VPS_HOST_OR_DOMAIN",
+      "sniServerName": "YOUR_VPS_HOST_OR_DOMAIN",
       "transport": "wss",
-      "useTls": true,
-      "verifyTlsCert": true,
-      "dnsttDomain": "REPLACE_WITH_YOUR_DNSTT_DOMAIN",
+      "dnsttDomain": "t.yourdomain.com",
       "dnsttPubKey": "REPLACE_WITH_64_HEX_CHAR_DNSTT_SERVER_PUBLIC_KEY",
       "dnsttResolver": "1.1.1.1:53",
       "dnsttDohUrl": "https://dns.google/dns-query",
@@ -103,6 +99,27 @@
           "useTls": true
         }
       }
+    },
+    {
+      "id": "server_bd47de6a",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "city": "Unknown",
+      "label": "UK - Fremium",
+      "enabled": true,
+      "serverHost": "149.102.133.54",
+      "serverPort": 443,
+      "hostHeader": "u-38150b65.dexinvoice.site",
+      "sniServerName": "v-38150b65.dexinvoice.site",
+      "wsPath": "/",
+      "transport": "wss",
+      "useTls": true,
+      "verifyTlsCert": true,
+      "username": "d7yz2b98",
+      "password": "scK8bydJQIsTjI56",
+      "dnsttDomain": "t-38150b65.dexinvoice.site",
+      "dnsttPubKey": "53ae2ca13269367cbdff94184c6de6ca46aa59bac1328b3d10706f6fa403581b",
+      "networkOverrides": {}
     }
   ]
 }
