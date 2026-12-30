@@ -74,7 +74,7 @@
       "useTls": false,
       "verifyTlsCert": true,
       "username": "opentunnel-oldkelvin57",
-      "password": "<your new password>",
+      "password": "<oldkelvin57>",
       "udpgwPort": 7100,
       "customHeaders": ""
     }
