@@ -3,8 +3,7 @@
   "updatedAt": "2026-12-30T00:00:00Z",
   "defaults": {
     "serverPort": 443,
-    "wsPath": "/",
-    "transport": "wss",
+    "wsPath": "/ssh-ws",
     "useTls": true,
     "verifyTlsCert": true,
     "username": "u2137082954",
@@ -14,70 +13,96 @@
     "udpgwPort": 7300,
     "dnsServer": "1.1.1.1",
     "mtu": 1400,
-    "keepAliveSec": 25
+    "keepAliveSec": 25,
+    "transport": "wss",
+    "dnsttLocalPort": 7000,
+    "dnsttMtu": 1232
   },
   "networks": [
+    {
+      "id": "mtn",
+      "name": "MTN",
+      "shortLabel": "MTN",
+      "enabled": true,
+      "mode": "FDNS",
+      "mtu": 1232,
+      "dnsServer": "8.8.8.8",
+      "keepAliveSec": 25,
+      "description": "Fast DNS UDP profile"
+    },
     {
       "id": "glo",
       "name": "Glo",
       "shortLabel": "glo",
       "enabled": true,
       "mode": "DNS",
-      "mtu": 1400,
+      "mtu": 1232,
       "dnsServer": "1.1.1.1",
       "keepAliveSec": 25,
-      "description": "Glo mobile data profile"
-    },
-    {
-      "id": "mtn",
-      "name": "MTN",
-      "shortLabel": "MTN",
-      "enabled": true,
-      "mode": "DNS",
-      "mtu": 1420,
-      "dnsServer": "8.8.8.8",
-      "keepAliveSec": 25,
-      "description": "MTN mobile data profile"
+      "description": "SlowDNS DoH profile"
     },
     {
       "id": "airtel",
       "name": "Airtel",
       "shortLabel": "airtel",
       "enabled": true,
-      "mode": "DNS",
+      "mode": "GOOD",
       "mtu": 1400,
       "dnsServer": "1.1.1.1",
       "keepAliveSec": 25,
-      "description": "Airtel mobile data profile"
+      "description": "Standard WSS profile"
     },
     {
       "id": "telecel",
       "name": "Telecel",
-      "shortLabel": "telecel",
+      "shortLabel": "TC",
       "enabled": true,
       "mode": "DNS",
       "mtu": 1400,
       "dnsServer": "1.1.1.1",
       "keepAliveSec": 25,
-      "description": "Telecel mobile data profile"
+      "description": "Standard WSS profile"
     }
   ],
   "servers": [
     {
       "id": "us-1",
-      "enabled": true,
       "country": "United States",
       "countryCode": "US",
       "city": "New York",
-      "label": "US Server 1",
+      "label": "US - New York - 01",
+      "enabled": true,
       "serverHost": "3h-unitedstates1.09vpn.com",
       "hostHeader": "3h-unitedstates1.09vpn.com",
       "sniServerName": "3h-unitedstates1.09vpn.com",
       "serverPort": 443,
+      "wsPath": "/ssh-ws",
       "transport": "wss",
-      "wsPath": "/",
       "useTls": true,
-      "verifyTlsCert": true
+      "verifyTlsCert": true,
+      "dnsttDomain": "REPLACE_WITH_YOUR_DNSTT_DOMAIN",
+      "dnsttPubKey": "REPLACE_WITH_64_HEX_CHAR_DNSTT_SERVER_PUBLIC_KEY",
+      "dnsttResolver": "1.1.1.1:53",
+      "dnsttDohUrl": "https://dns.google/dns-query",
+      "networkOverrides": {
+        "mtn": {
+          "transport": "fdns",
+          "dnsttResolver": "1.1.1.1:53",
+          "dnsttLocalPort": 7000,
+          "dnsttMtu": 1232
+        },
+        "glo": {
+          "transport": "slowdns",
+          "dnsttDohUrl": "https://dns.google/dns-query",
+          "dnsttLocalPort": 7000,
+          "dnsttMtu": 1232
+        },
+        "airtel": {
+          "transport": "wss",
+          "serverPort": 443,
+          "useTls": true
+        }
+      }
     }
   ]
 }
