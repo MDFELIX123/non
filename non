@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T00:00:00Z",
+  "updatedAt": "2026-12-30T15:00:00Z",
+  "supportTelegram": "glovpnOfficial",
   "defaults": {
     "serverPort": 443,
     "wsPath": "/",
     "useTls": true,
-    "verifyTlsCert": true,
-    "username": "d7yz2b98",
-    "password": "scK8bydJQIsTjI56",
+    "verifyTlsCert": false,
+    "username": "opentunnel-oldkelvin5",
+    "password": "oldkelvin5",
     "pinnedHostKeySha256": "",
     "localSocksPort": 10808,
     "udpgwPort": 7300,
     "dnsServer": "1.1.1.1",
     "mtu": 1400,
     "keepAliveSec": 25,
-    "transport": "wss",
-    "dnsttLocalPort": 7000,
-    "dnsttMtu": 1232
+    "customHeaders": "",
+    "splitDelayMs": 100
   },
   "networks": [
     {
@@ -24,102 +24,132 @@
       "name": "MTN",
       "shortLabel": "MTN",
       "enabled": true,
-      "mode": "FDNS",
-      "mtu": 1232,
+      "mtu": 1420,
       "dnsServer": "8.8.8.8",
       "keepAliveSec": 25,
-      "description": "Fast DNS UDP profile"
+      "description": "MTN mobile data profile"
     },
     {
       "id": "glo",
       "name": "Glo",
       "shortLabel": "glo",
       "enabled": true,
-      "mode": "DNS",
-      "mtu": 1232,
+      "mtu": 1400,
       "dnsServer": "1.1.1.1",
       "keepAliveSec": 25,
-      "description": "SlowDNS DoH profile"
+      "description": "Glo mobile data profile"
     },
     {
       "id": "airtel",
       "name": "Airtel",
       "shortLabel": "airtel",
       "enabled": true,
-      "mode": "GOOD",
       "mtu": 1400,
       "dnsServer": "1.1.1.1",
       "keepAliveSec": 25,
-      "description": "Standard WSS profile"
+      "description": "Airtel mobile data profile"
     },
     {
       "id": "telecel",
       "name": "Telecel",
-      "shortLabel": "TC",
+      "shortLabel": "telecel",
       "enabled": true,
-      "mode": "DNS",
       "mtu": 1400,
       "dnsServer": "1.1.1.1",
       "keepAliveSec": 25,
-      "description": "Standard WSS profile"
+      "description": "Telecel mobile data profile"
     }
   ],
   "servers": [
     {
-      "id": "gh-acc-01",
-      "country": "Ghana",
-      "countryCode": "GH",
-      "city": "Accra",
-      "label": "GH - Accra - 01",
+      "id": "optnl-cas1-raw",
+      "country": "United States",
+      "countryCode": "US",
+      "city": "Ashburn",
+      "label": "US - CAS-1 Raw HTTP (Port 80)",
       "enabled": true,
-      "serverHost": "YOUR_VPS_HOST_OR_DOMAIN",
-      "hostHeader": "YOUR_VPS_HOST_OR_DOMAIN",
-      "sniServerName": "YOUR_VPS_HOST_OR_DOMAIN",
-      "transport": "wss",
-      "dnsttDomain": "t.yourdomain.com",
-      "dnsttPubKey": "REPLACE_WITH_64_HEX_CHAR_DNSTT_SERVER_PUBLIC_KEY",
-      "dnsttResolver": "1.1.1.1:53",
-      "dnsttDohUrl": "https://dns.google/dns-query",
+      "transport": "raw_http",
+      "serverHost": "https://optnl.com",
+      "serverPort": 22,
+      "proxyHost": "https://optnl.com",
+      "proxyPort": 80,
+      "username": "opentunnel-oldkelvin5",
+      "password": "oldkelvin5",
+      "rawPayload": "GET / HTTP/1.1[crlf]Host: https://optnl.com[crlf]Connection: Upgrade[crlf]User-Agent: Mozilla/5.0[crlf]Upgrade: websocket[crlf][crlf]",
+      "splitDelayMs": 100,
       "networkOverrides": {
         "mtn": {
-          "transport": "fdns",
-          "dnsttResolver": "1.1.1.1:53",
-          "dnsttLocalPort": 7000,
-          "dnsttMtu": 1232
+          "mtu": 1420,
+          "dnsServer": "8.8.8.8",
+          "keepAliveSec": 20
         },
-        "glo": {
-          "transport": "slowdns",
-          "dnsttDohUrl": "https://dns.google/dns-query",
-          "dnsttLocalPort": 7000,
-          "dnsttMtu": 1232
-        },
-        "airtel": {
-          "transport": "wss",
-          "serverPort": 443,
-          "useTls": true
+        "telecel": {
+          "mtu": 1400,
+          "dnsServer": "9.9.9.9",
+          "keepAliveSec": 25
         }
       }
     },
     {
-      "id": "server_bd47de6a",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "city": "Unknown",
-      "label": "UK - Fremium",
+      "id": "optnl-cas1-connect",
+      "country": "United States",
+      "countryCode": "US",
+      "city": "Ashburn",
+      "label": "US - CAS-1 HTTP CONNECT (8080)",
       "enabled": true,
-      "serverHost": "149.102.133.54",
-      "serverPort": 443,
-      "hostHeader": "u-38150b65.dexinvoice.site",
-      "sniServerName": "v-38150b65.dexinvoice.site",
-      "wsPath": "/",
+      "transport": "raw_http",
+      "serverHost": "https://optnl.com",
+      "serverPort": 22,
+      "proxyHost": "https://optnl.com",
+      "proxyPort": 8080,
+      "username": "opentunnel-oldkelvin5",
+      "password": "oldkelvin5",
+      "rawPayload": "",
+      "networkOverrides": {
+        "mtn": {
+          "mtu": 1420,
+          "dnsServer": "8.8.8.8"
+        },
+        "airtel": {
+          "mtu": 1400,
+          "dnsServer": "1.1.1.1"
+        }
+      }
+    },
+    {
+      "id": "optnl-cas1-wss",
+      "country": "United States",
+      "countryCode": "US",
+      "city": "Ashburn",
+      "label": "US - CAS-1 WSS TLS (Port 443)",
+      "enabled": true,
       "transport": "wss",
+      "serverHost": "https://optnl.com",
+      "serverPort": 443,
+      "wsPath": "/",
+      "hostHeader": "https://optnl.com",
+      "sniServerName": "https://optnl.com",
       "useTls": true,
-      "verifyTlsCert": true,
-      "username": "d7yz2b98",
-      "password": "scK8bydJQIsTjI56",
-      "dnsttDomain": "t-38150b65.dexinvoice.site",
-      "dnsttPubKey": "53ae2ca13269367cbdff94184c6de6ca46aa59bac1328b3d10706f6fa403581b",
-      "networkOverrides": {}
+      "verifyTlsCert": false,
+      "username": "opentunnel-oldkelvin5",
+      "password": "oldkelvin5"
+    },
+    {
+      "id": "optnl-cas1-fdns",
+      "country": "United States",
+      "countryCode": "US",
+      "city": "Ashburn",
+      "label": "US - CAS-1 Fast DNS (DNSTT)",
+      "enabled": true,
+      "transport": "fdns",
+      "serverHost": "https://optnl.com",
+      "serverPort": 22,
+      "username": "opentunnel-oldkelvin5",
+      "password": "oldkelvin5",
+      "dnsttDomain": "https://optnl.com",
+      "dnsttPubKey": "f37a520a4987f50e7f11c8fa7bb9df13eb0b7818b565869dbf9f0ca0f5c3a24d",
+      "dnsttResolver": "8.8.8.8:53",
+      "dnsttMtu": 1232
     }
   ]
 }
