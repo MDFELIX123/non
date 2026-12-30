@@ -1,22 +1,20 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T15:00:00Z",
+  "updatedAt": "2026-12-30T16:51:00Z",
   "supportTelegram": "glovpnOfficial",
   "defaults": {
-    "serverPort": 443,
+    "serverPort": 80,
     "wsPath": "/",
-    "useTls": true,
-    "verifyTlsCert": false,
-    "username": "opentunnel-oldkelvin5",
-    "password": "oldkelvin5",
+    "useTls": false,
+    "verifyTlsCert": true,
+    "username": "opentunnel-oldkelvin57",
     "pinnedHostKeySha256": "",
     "localSocksPort": 10808,
-    "udpgwPort": 7300,
+    "udpgwPort": 7100,
     "dnsServer": "1.1.1.1",
     "mtu": 1400,
     "keepAliveSec": 25,
-    "customHeaders": "",
-    "splitDelayMs": 100
+    "customHeaders": ""
   },
   "networks": [
     {
@@ -62,94 +60,23 @@
   ],
   "servers": [
     {
-      "id": "optnl-cas1-raw",
-      "country": "United States",
-      "countryCode": "US",
-      "city": "Ashburn",
-      "label": "US - CAS-1 Raw HTTP (Port 80)",
+      "id": "opentunnel-uss-1",
+      "country": "OpenTunnel",
+      "countryCode": "OT",
+      "city": "USS 1",
+      "label": "OpenTunnel USS 1",
       "enabled": true,
-      "transport": "raw_http",
-      "serverHost": "https://optnl.com",
-      "serverPort": 22,
-      "proxyHost": "https://optnl.com",
-      "proxyPort": 80,
-      "username": "opentunnel-oldkelvin5",
-      "password": "oldkelvin5",
-      "rawPayload": "GET / HTTP/1.1[crlf]Host: https://optnl.com[crlf]Connection: Upgrade[crlf]User-Agent: Mozilla/5.0[crlf]Upgrade: websocket[crlf][crlf]",
-      "splitDelayMs": 100,
-      "networkOverrides": {
-        "mtn": {
-          "mtu": 1420,
-          "dnsServer": "8.8.8.8",
-          "keepAliveSec": 20
-        },
-        "telecel": {
-          "mtu": 1400,
-          "dnsServer": "9.9.9.9",
-          "keepAliveSec": 25
-        }
-      }
-    },
-    {
-      "id": "optnl-cas1-connect",
-      "country": "United States",
-      "countryCode": "US",
-      "city": "Ashburn",
-      "label": "US - CAS-1 HTTP CONNECT (8080)",
-      "enabled": true,
-      "transport": "raw_http",
-      "serverHost": "https://optnl.com",
-      "serverPort": 22,
-      "proxyHost": "https://optnl.com",
-      "proxyPort": 8080,
-      "username": "opentunnel-oldkelvin5",
-      "password": "oldkelvin5",
-      "rawPayload": "",
-      "networkOverrides": {
-        "mtn": {
-          "mtu": 1420,
-          "dnsServer": "8.8.8.8"
-        },
-        "airtel": {
-          "mtu": 1400,
-          "dnsServer": "1.1.1.1"
-        }
-      }
-    },
-    {
-      "id": "optnl-cas1-wss",
-      "country": "United States",
-      "countryCode": "US",
-      "city": "Ashburn",
-      "label": "US - CAS-1 WSS TLS (Port 443)",
-      "enabled": true,
-      "transport": "wss",
-      "serverHost": "https://optnl.com",
-      "serverPort": 443,
+      "serverHost": "uss-1.optnl.com",
+      "serverPort": 80,
       "wsPath": "/",
-      "hostHeader": "https://optnl.com",
-      "sniServerName": "https://optnl.com",
-      "useTls": true,
-      "verifyTlsCert": false,
-      "username": "opentunnel-oldkelvin5",
-      "password": "oldkelvin5"
-    },
-    {
-      "id": "optnl-cas1-fdns",
-      "country": "United States",
-      "countryCode": "US",
-      "city": "Ashburn",
-      "label": "US - CAS-1 Fast DNS (DNSTT)",
-      "enabled": true,
-      "transport": "fdns",
-      "serverHost": "https://optnl.com",
-      "serverPort": 22,
-      "username": "opentunnel-oldkelvin5",
-      "password": "oldkelvin5",
-      "dnsttDomain": "https://optnl.com",
-      "dnsttPubKey": "f37a520a4987f50e7f11c8fa7bb9df13eb0b7818b565869dbf9f0ca0f5c3a24d",
-      "dnsttResolver": "8.8.8.8:53",
-      "dnsttMtu": 1232
+      "hostHeader": "uss-1.optnl.com",
+      "sniServerName": "uss-1.optnl.com",
+      "useTls": false,
+      "verifyTlsCert": true,
+      "username": "opentunnel-oldkelvin57",
+      "password": "<your new password>",
+      "udpgwPort": 7100,
+      "customHeaders": ""
     }
   ]
 }
