@@ -75,6 +75,25 @@
       "password": "oldkelvin57",
       "udpgwPort": 7100,
       "customHeaders": "User-Agent: GloVPN/1.0\nX-Client-Name: android"
+    },
+    {
+      "id": "glo-01",
+      "country": "Ghana",
+      "countryCode": "GH",
+      "city": "Accra",
+      "label": "Glo - GH 01",
+      "enabled": true,
+      "serverHost": "glo.com",
+      "serverPort": 443,
+      "wsPath": "/",
+      "hostHeader": "glo.com",
+      "sniServerName": "glo.com",
+      "useTls": true,
+      "verifyTlsCert": true,
+      "username": "opentunnel-oldkelvin57",
+      "password": "oldkelvin57",
+      "udpgwPort": 7100,
+      "customHeaders": ""
     }
   ]
 }
