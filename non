@@ -5,7 +5,7 @@
   "defaults": {
     "localSocksPort": 10808,
     "dnsServer": "1.1.1.1",
-    "dnsMode": "socks5-remote",
+    "dnsMode": "tunneled-tcp",
     "mtu": 1400,
     "keepAliveSec": 25,
     "pinnedHostKeySha256": ""
@@ -19,7 +19,7 @@
       "enabled": true,
       "mtu": 1400,
       "dnsServer": "1.1.1.1",
-      "dnsMode": "socks5-remote",
+      "dnsMode": "tunneled-tcp",
       "keepAliveSec": 25
     },
     {
@@ -30,7 +30,7 @@
       "enabled": true,
       "mtu": 1420,
       "dnsServer": "8.8.8.8",
-      "dnsMode": "socks5-remote",
+      "dnsMode": "tunneled-tcp",
       "keepAliveSec": 25
     },
     {
@@ -41,7 +41,7 @@
       "enabled": true,
       "mtu": 1400,
       "dnsServer": "1.1.1.1",
-      "dnsMode": "socks5-remote",
+      "dnsMode": "tunneled-tcp",
       "keepAliveSec": 25
     },
     {
@@ -52,7 +52,7 @@
       "enabled": true,
       "mtu": 1400,
       "dnsServer": "9.9.9.9",
-      "dnsMode": "socks5-remote",
+      "dnsMode": "tunneled-tcp",
       "keepAliveSec": 25
     }
   ],
