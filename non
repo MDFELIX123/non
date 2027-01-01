@@ -81,7 +81,7 @@
       "country": "Ghana",
       "countryCode": "GH",
       "city": "Accra",
-      "label": "Glo - GH 01",
+      "label": "Glo1 - GH 01",
       "enabled": true,
       "serverHost": "glo.com",
       "serverPort": 443,
