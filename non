@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T13:36:03Z",
+  "updatedAt": "2027-01-02T13:37:12Z",
   "supportTelegram": "glovpnOfficial",
   "defaults": {
     "serverPort": 443,
@@ -16,106 +16,6 @@
     "keepAliveSec": 25,
     "customHeaders": ""
   },
-  "networks": [
-    {
-      "id": "glo",
-      "name": "Glo",
-      "shortLabel": "glo",
-      "mode": "WSS",
-      "enabled": true,
-      "mtu": 1400,
-      "dnsServer": "1.1.1.1",
-      "keepAliveSec": 25,
-      "description": "Glo mobile data profile"
-    },
-    {
-      "id": "mtn",
-      "name": "MTN",
-      "shortLabel": "MTN",
-      "mode": "WSS",
-      "enabled": true,
-      "mtu": 1420,
-      "dnsServer": "8.8.8.8",
-      "keepAliveSec": 25,
-      "description": "MTN mobile data profile"
-    },
-    {
-      "id": "airtel",
-      "name": "Airtel",
-      "shortLabel": "airtel",
-      "mode": "WSS",
-      "enabled": true,
-      "mtu": 1400,
-      "dnsServer": "1.1.1.1",
-      "keepAliveSec": 25,
-      "description": "Airtel mobile data profile"
-    },
-    {
-      "id": "telecel",
-      "name": "Telecel",
-      "shortLabel": "telecel",
-      "mode": "WSS",
-      "enabled": true,
-      "mtu": 1400,
-      "dnsServer": "9.9.9.9",
-      "keepAliveSec": 25,
-      "description": "Telecel mobile data profile"
-    }
-  ],
-  "servers": [
-    {
-      "id": "us-ny-01",
-      "country": "United States",
-      "countryCode": "US",
-      "city": "New York",
-      "label": "OpenTunnel - US 01",
-      "enabled": true,
-      "expiresAt": "",
-      "serverHost": "uss-1.optnl.com",
-      "serverPort": 443,
-      "wsPath": "/",
-      "transport": "wss",
-      "useTls": true,
-      "verifyTlsCert": true,
-      "username": "opentunnel-oldkelvin57",
-      "password": "oldkelvin57",
-      "hostHeader": "uss-1.optnl.com",
-      "sniServerName": "uss-1.optnl.com",
-      "customHeaders": "User-Agent: GloVPN/1.0\nX-Client-Name: android",
-      "pinnedHostKeySha256": "",
-      "localSocksPort": 10808,
-      "udpgwPort": 7100,
-      "dnsServer": "1.1.1.1",
-      "mtu": 1400,
-      "keepAliveSec": 25,
-      "networkOverrides": {}
-    },
-    {
-      "id": "glo-01",
-      "country": "Ghana",
-      "countryCode": "GH",
-      "city": "Accra",
-      "label": "Glo1 - GH 01",
-      "enabled": true,
-      "expiresAt": "",
-      "serverHost": "glo.com",
-      "serverPort": 443,
-      "wsPath": "/",
-      "transport": "wss",
-      "useTls": true,
-      "verifyTlsCert": true,
-      "username": "opentunnel-oldkelvin57",
-      "password": "oldkelvin57",
-      "hostHeader": "glo.com",
-      "sniServerName": "glo.com",
-      "customHeaders": "",
-      "pinnedHostKeySha256": "",
-      "localSocksPort": 10808,
-      "udpgwPort": 7100,
-      "dnsServer": "1.1.1.1",
-      "mtu": 1400,
-      "keepAliveSec": 25,
-      "networkOverrides": {}
-    }
-  ]
+  "networks": [],
+  "servers": []
 }
